@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結する禁煙カウンターアプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/quit-smoking/
+
+## ライセンス
+
+[MIT License](LICENSE)
